@@ -3,6 +3,6 @@ Welcome to the rails_workshop wiki!
 - User: Merlin
 - Timeentry: Malte
 - Contract: Valentin
-- Category: Frank
+- Tags: Frank
 - Team: Flemming
 - Roles, Teamroles: Merlin
